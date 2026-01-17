@@ -1,0 +1,73 @@
+input[type="text"] {
+    border: 2px solid black;
+
+}
+
+input[type="text"] {
+    border: 2px solid black;
+}
+  
+body {
+    background-color: lightblue;
+    font-family: 'Courier New', Courier, monospace, sans-serif;
+}
+
+h1 {
+    color: navy;
+    text-align: center;
+}
+
+a {
+    color: rebeccapurple;
+    text-decoration: overline;
+}
+
+a:hover {
+    color: aqua;
+}
+
+ul > li {
+    font-weight: bold;
+}
+
+h1 + p {
+    font-size: 18px;
+    color: darkgreen;
+}
+
+li:hover {
+    color: orange;
+}
+
+li {
+    color:brown
+}
+
+:nth-child(2) {
+    background-color: lightgray;
+}
+
+p:not(:first-of-type) {
+    text-decoration: underline;
+}
+
+div:not(.Box2) {
+    margin: 10px;
+    border: 2px dashed orange;
+
+
+}
+ 
+li::before(1) {
+    content:"🤣"
+    
+}
+
+li::after(2) {
+    content: "🚀";
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: red;
+}
